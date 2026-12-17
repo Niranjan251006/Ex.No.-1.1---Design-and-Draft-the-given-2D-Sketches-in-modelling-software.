@@ -1,4 +1,4 @@
-[ex1 final.pdf](https://github.com/user-attachments/files/36479883/ex1.final.pdf)
+
 # Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
 
 ## AIM
